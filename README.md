@@ -1,0 +1,3 @@
+# Immer mehr von dir
+
+Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Immer mehr von dir, immer mehr. Immer mehr sein wie du, immer mehr. Immer mehr deine Worte verstehen, deine Werke tun, o Herr, immer m…
