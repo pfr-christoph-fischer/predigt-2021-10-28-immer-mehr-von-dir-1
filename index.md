@@ -7,7 +7,7 @@ scripture: Galater 5,1-6
 summary: "Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Immer mehr von dir, immer mehr. Immer mehr sein wie du, immer mehr. Immer mehr deine Worte verstehen, deine Werke tun, o Herr, immer m…"
 source: pfarrplaner
 source_id: "207@www.pfarrplaner.de"
-cover: cover.jpg
+cover: immer-mehr-von-dir-1.jpg
 cover_alt: "Titelbild zur Predigt \"Immer mehr von dir\"."
 legacy_id: 207
 events:
